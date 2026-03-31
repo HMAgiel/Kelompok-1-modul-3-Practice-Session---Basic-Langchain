@@ -4,10 +4,10 @@ Aplikasi CLI sederhana yang menjelaskan topik kompleks menjadi penjelasan mudah 
 
 ## Contoh
 ```
-Enter topic: blochchain
+Enter topic: blockchain
 ```
 
-Output: penjelasan blokchain dengan bahasa sederhana, analogi kehidupan sehari-hari, maksimal 3 paragraf.
+Output: penjelasan blockchain dengan bahasa sederhana, analogi kehidupan sehari-hari, maksimal 3 paragraf.
 
 ---
 
@@ -30,7 +30,7 @@ Secara teknis bisa, tapi LangChain membuat kode lebih rapi dan terstruktur:
 Model AI yang dilatih dengan sangat banyak data teks sehingga bisa memahami dan menghasilkan teks. Contohnya GPT-4 dari OpenAI. Di project ini, LLM bertugas untuk menjelaskan seperti guru kepada anak 10 tahun.
 
 ### Chain
-Rangkaian komponen yang disambung menjadi satu alur kerja. Di project ini alurnya adalah: `PromptTemplate -> LLM -> Output`. Langchain menggunakan tanda `|` untuk menyambung tiap komponen, mirip seperti pipa air yang mengalirkan data dari satu tahap ke tahap berikutnya.
+Rangkaian komponen yang disambung menjadi satu alur kerja. Di project ini alurnya adalah: `User Input -> PromptTemplate -> LLM -> Output`. Langchain menggunakan tanda `|` untuk menyambung tiap komponen, mirip seperti pipa air yang mengalirkan data dari satu tahap ke tahap berikutnya.
 
 ---
 
