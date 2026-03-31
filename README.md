@@ -1,4 +1,4 @@
-# EL10 Bot 👦
+# ELI10 Bot 👦
 
 Aplikasi CLI sederhana yang menjelaskan topik kompleks menjadi penjelasan mudah dipahami anak berusia 10 tahun, menggunakan LangChain dan OpenAI.
 
@@ -28,6 +28,9 @@ Secara teknis bisa, tapi LangChain membuat kode lebih rapi dan terstruktur:
 
 ### LLM (Large Language Model)
 Model AI yang dilatih dengan sangat banyak data teks sehingga bisa memahami dan menghasilkan teks. Contohnya GPT-4 dari OpenAI. Di project ini, LLM bertugas untuk menjelaskan seperti guru kepada anak 10 tahun.
+
+### Prompt
+Instruksi yang dikirim ke LLM untuk mengarahkan jawaban yang dihasilkan. Semakin jelas instruksinya, semakin bagus hasilnya. Di project ini, prompt menginstruksikan LLM untuk menjelaskan topik seperti guru kepada anak 10 tahun.
 
 ### Chain
 Rangkaian komponen yang disambung menjadi satu alur kerja. Di project ini alurnya adalah: `User Input -> PromptTemplate -> LLM -> Output`. Langchain menggunakan tanda `|` untuk menyambung tiap komponen, mirip seperti pipa air yang mengalirkan data dari satu tahap ke tahap berikutnya.
