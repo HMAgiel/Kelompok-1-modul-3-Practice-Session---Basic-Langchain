@@ -1,4 +1,4 @@
-# EL10 Bot
+# EL10 Bot 👦
 
 Aplikasi CLI sederhana yang menjelaskan topik kompleks menjadi penjelasan mudah dipahami anak berusia 10 tahun, menggunakan LangChain dan OpenAI.
 
